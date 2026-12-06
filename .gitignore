@@ -430,3 +430,4 @@ FodyWeavers.xsd
 *.msix
 *.msm
 *.msp
+/LRFF13_ID_ZTR_Extractor/Properties/launchSettings.json
