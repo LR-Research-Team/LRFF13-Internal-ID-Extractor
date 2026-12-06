@@ -17,14 +17,13 @@ It parses game data (wtb and ztr files, exported to json and txt) and exports th
    - `item.json` located in `weiss_data\db\resident\` (exported from `item.wdb`).
    - `txtres_us.txt` located in `weiss_data\txtres\resident\system\` (exported from `txtres_us.ztr`).
 3. **Run the application** with the required arguments:
-
-   LRFF13_ID_ZTR_Extractor.exe <item.json> <txtres_us.txt> <outputpath>
-   LRFF13_ID_ZTR_Extractor.exe "C:\Path\item.json" "C:\Path\txtres_us.txt" "C:\path\output\"
-
-   Output files will be generated in the specified locations (see `Program.Main` for details).
+- Parameter 1: Path to item.json (exported from weiss_data\db\resident\item.wdb
+- Parameter 2: Path to txtres_us.txt (exported from weiss_data\txtres\resident\system\txtres_us.ztr
+- Parameter 3: Output folder path
+- Parameter 4: Optional: Export type switch, available options: csv, md, or both (default)
 
    **Example:**
-   `LRFF13_ID_ZTR_Extractor.exe "C:\Program Files (x86)\Steam\steamapps\common\LIGHTNING RETURNS FINAL FANTASY XIII\weiss_data\db\resident\item.json" "C:\Program Files (x86)\Steam\steamapps\common\LIGHTNING RETURNS FINAL FANTASY XIII\weiss_data\txtres\resident\system\txtres_us.txt" "c:\temp\IdOutput"`
+   `LRFF13_ID_ZTR_Extractor.exe "C:\Program Files (x86)\Steam\steamapps\common\LIGHTNING RETURNS FINAL FANTASY XIII\weiss_data\db\resident\item.json" "C:\Program Files (x86)\Steam\steamapps\common\LIGHTNING RETURNS FINAL FANTASY XIII\weiss_data\txtres\resident\system\txtres_us.txt" "c:\temp\IdOutput" md`
 
 ## Output
 
